@@ -572,7 +572,7 @@ sudo apt install gnupg scdaemon pcscd yubikey-manager
 sudo pacman -S gnupg ccid pcsclite yubikey-manager
 
 # Void
-sudo xbps-install gnupg gnupg2-scdaemon pcsclite yubikey-manager
+sudo xbps-install gnupg gnupg2-scdaemon pcsclite pcsc-ccid yubikey-manager
 
 # openSUSE
 sudo zypper install gpg2 pcsc-ccid yubikey-manager
